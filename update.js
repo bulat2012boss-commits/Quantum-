@@ -1,4 +1,4 @@
-// Quantum Messenger - Version 2.0.1 Update System
+// Quantum Messenger - Version 2.0.2 Update System
 
 // Добавляем стили для окна обновления
 const updateStyles = document.createElement('style');
@@ -123,7 +123,7 @@ document.head.appendChild(updateStyles);
 
 // Основная функция
 function initVersionUpdate() {
-    const updateAccepted = localStorage.getItem('quantum_update_2.0.1_accepted');
+    const updateAccepted = localStorage.getItem('quantum_update_2.0.2_accepted');
     
     if (updateAccepted !== 'true') {
         setTimeout(showUpdateModal, 1500);
@@ -150,62 +150,53 @@ function showUpdateModal() {
                 <div style="font-size: 48px; color: #4facfe; margin-bottom: 10px;">
                     <i class="fas fa-rocket"></i>
                 </div>
-                <h2 style="margin-bottom: 10px; color: #4facfe;">Что нового в версии 2.0.1</h2>
-                <div class="version-badge">v2.0.1</div>
+                <h2 style="margin-bottom: 10px; color: #4facfe;">Что нового в версии 2.0.2</h2>
+                <div class="version-badge">v2.0.2</div>
             </div>
             
             <div class="new-features-list">
                 <div class="new-feature-item">
                     <div class="feature-icon">
-                        <i class="fas fa-quote-right"></i>
+                        <i class="fas fa-language"></i>
                     </div>
                     <div class="feature-info">
-                        <h4>Цитаты дня</h4>
+                        <h4>Перевод сообщений</h4>
                     </div>
                 </div>
                 
                 <div class="new-feature-item">
                     <div class="feature-icon">
-                        <i class="fas fa-comments"></i>
+                        <i class="fas fa-spinner"></i>
                     </div>
                     <div class="feature-info">
-                        <h4>Дебаты</h4>
+                        <h4>Загрузка в виде скелетов</h4>
                     </div>
                 </div>
                 
                 <div class="new-feature-item">
                     <div class="feature-icon">
-                        <i class="fas fa-calendar-alt"></i>
+                        <i class="fas fa-history"></i>
                     </div>
                     <div class="feature-info">
-                        <h4>Календарь активности в профиле</h4>
+                        <h4>Текстовые истории</h4>
                     </div>
                 </div>
                 
                 <div class="new-feature-item">
                     <div class="feature-icon">
-                        <i class="fas fa-tags"></i>
+                        <i class="fas fa-bolt"></i>
                     </div>
                     <div class="feature-info">
-                        <h4>Теги</h4>
+                        <h4>Оптимизация производительности</h4>
                     </div>
                 </div>
                 
                 <div class="new-feature-item">
                     <div class="feature-icon">
-                        <i class="fas fa-file-alt"></i>
+                        <i class="fas fa-bug"></i>
                     </div>
                     <div class="feature-info">
-                        <h4>Суммаризация чатов</h4>
-                    </div>
-                </div>
-                
-                <div class="new-feature-item">
-                    <div class="feature-icon">
-                        <i class="fas fa-user-secret"></i>
-                    </div>
-                    <div class="feature-info">
-                        <h4>Секретные чаты</h4>
+                        <h4>Исправление ошибок и улучшения</h4>
                     </div>
                 </div>
             </div>
@@ -232,7 +223,7 @@ function showUpdateModal() {
     // Обработчики событий
     document.getElementById('acceptUpdateBtn').addEventListener('click', function() {
         // Сохраняем, что пользователь принял обновление
-        localStorage.setItem('quantum_update_2.0.1_accepted', 'true');
+        localStorage.setItem('quantum_update_2.0.2_accepted', 'true');
         
         // Анимация закрытия
         modal.style.opacity = "0";
@@ -274,6 +265,6 @@ document.addEventListener('DOMContentLoaded', initVersionUpdate);
 
 // Экспортируем функцию для ручного вызова (если нужно)
 window.showQuantumUpdate = function() {
-    localStorage.removeItem('quantum_update_2.0.1_accepted');
+    localStorage.removeItem('quantum_update_2.0.2_accepted');
     showUpdateModal();
 };
